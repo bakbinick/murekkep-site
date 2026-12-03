@@ -2,7 +2,7 @@
 window.MK_SITE = {
   // Mağaza ve satış bağlantıları: hazır olunca doldur
   storeUrl: '',            // Chrome Web Store sayfası
-  buyUrl: '',              // Gumroad ürün sayfası (ör. https://bakbinick.gumroad.com/l/murekkep)
+  buyUrl: 'https://bakbinick.gumroad.com/l/murekkep',   // Gumroad ürün sayfası
   price: '9,99 $',         // Pro fiyatı: erken destekçi, ilk 100 kişi
   support: 'bakbinick@hotmail.com'
 };
