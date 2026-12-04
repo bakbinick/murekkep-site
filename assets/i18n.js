@@ -1,7 +1,7 @@
 // Mürekkep sitesi — çeviriler (Türkçe metinler doğrudan sayfadadır)
 window.MK_SITE = {
   // Mağaza ve satış bağlantıları: hazır olunca doldur
-  storeUrl: '',            // Chrome Web Store sayfası
+  storeUrl: 'https://chromewebstore.google.com/detail/cpdbgbmcfgcogjdoifnoancpaadhdifl',            // Chrome Web Store sayfası
   buyUrl: 'https://bakbinick.gumroad.com/l/murekkep',   // Gumroad ürün sayfası
   price: '9,99 $',         // Pro fiyatı: erken destekçi, ilk 100 kişi
   support: 'bakbinick@hotmail.com'
